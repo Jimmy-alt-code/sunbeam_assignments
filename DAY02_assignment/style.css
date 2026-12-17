@@ -1,0 +1,97 @@
+/* body{
+    background-color:purple;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+lable,input,buttton{
+    display:block;
+}
+.login-card{
+background-color:white;
+width:350px;
+margin:0 auto;
+padding:20px;
+border-radius:15px;
+}
+
+h2,p{
+    text-align: center;
+} */* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: purple;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.login-card {
+  background-color: white;
+  width: 350px;
+  padding: 24px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+h2,
+p {
+  text-align: center;
+  margin-top: 0;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  background-color: purple;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.7; ;
+}
+
+/* Optional: space out the register text if it's a <p> or <a> */
+.login-card p:last-child {
+  margin-top: 16px;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+```[cite: 1]
+
+*(Note: If `"Don't have an account?register"` is in a `<div>` or `<span>` rather than a `<p>`, you can target that element or add a class like `.register-link` to give it top margin and a space before `register`.)*[cite: 1]
+
+Would you like to adjust any specific colors, button styles, or spacing to match a particular design?

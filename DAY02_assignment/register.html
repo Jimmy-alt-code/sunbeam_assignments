@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+
+    <!-- Shared custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex justify-content-center align-items-center">
+    <main class="login-card">
+        <div class="text-center card-heading">
+            <h1>Create Account</h1>
+            <p>Register to get started</p>
+        </div>
+
+        <form id="registration-form">
+            <div class="mb-3 form-group">
+                <label for="full-name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="full-name" name="fullName"
+                       placeholder="Enter your name" autocomplete="name" required>
+            </div>
+
+            <div class="mb-3 form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" name="email"
+                       placeholder="Enter your email" autocomplete="email" required>
+            </div>
+
+            <div class="mb-3 form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" name="phone"
+                       placeholder="Enter your phone number" autocomplete="tel" required>
+            </div>
+
+            <div class="mb-3 form-group">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" name="password"
+                       placeholder="Create a password" autocomplete="new-password" required>
+            </div>
+
+            <div class="mb-3 form-group">
+                <label for="confirm-password" class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" id="confirm-password" name="confirmPassword"
+                       placeholder="Confirm your password" autocomplete="new-password" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 auth-button">Register</button>
+            <p id="form-status" class="form-status" role="status" hidden></p>
+        </form>
+
+        <p class="text-center account-link">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </main>
+
+    <!-- Only frontend validation: no data is sent to a server. -->
+    <script>
+        document.getElementById("registration-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirm-password").value;
+            const status = document.getElementById("form-status");
+
+            if (password !== confirmPassword) {
+                status.textContent = "Passwords do not match.";
+                status.classList.add("error");
+            } else {
+                status.textContent = "Form validated. This is a frontend demo.";
+                status.classList.remove("error");
+            }
+
+            status.hidden = false;
+        });
+    </script>
+</body>
+</html>
